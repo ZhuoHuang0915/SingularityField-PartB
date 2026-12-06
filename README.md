@@ -1,4 +1,4 @@
-# SingularityField-PartB
+# Singularity-Controlled Scalar Fields for Topology-Toolpath Co-Optimization of Continuous Fiber-Reinforced Composites
 
 ## 💡 Overview
 
